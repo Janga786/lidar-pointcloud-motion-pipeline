@@ -6,10 +6,10 @@ extent of its axis-aligned bounding box (AABB) — the smallest box,
 with edges parallel to the coordinate axes, that fully contains every
 point.
 
-This is the simplest possible "size" estimator and is robust to
-typical LiDAR sparsity (a single returning beam still contributes a
-sample to each axis), but it is sensitive to the orientation of the
-object: a rotated rectangle will read larger than its physical
+This is the simplest possible "size" estimator.  One stray point is
+enough to stretch the box, so it only gives an object's size when the
+cloud holds nothing else.  It is also sensitive to the orientation of
+the object: a rotated rectangle will read larger than its physical
 dimensions because the AABB has to grow to enclose the rotated
 extents.  For orientation-invariant sizing, follow with the
 :mod:`pcd_motion.orientation` PCA-based method to align the cloud

@@ -4,9 +4,9 @@ Point-cloud loader with invalid-point filtering.
 LiDAR captures regularly contain spurious returns at infinity (no echo
 within the sensor's range) and NaN values where the time-of-flight
 electronics couldn't lock onto a phase.  Both manifest in Open3D
-point clouds as numerical garbage that wrecks downstream algorithms
-— PCA gets dominated by a single Inf, ICP fails its Cholesky
-decomposition, bounding boxes blow up to infinite extent.
+point clouds as numerical garbage that wrecks downstream algorithms:
+PCA gets dominated by a single Inf and bounding boxes blow up to
+infinite extent.
 
 This loader strips those points before any downstream stage ever
 sees them.
