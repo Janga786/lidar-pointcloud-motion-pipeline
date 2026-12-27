@@ -35,7 +35,7 @@ For a folder of `.pcd` frames, the pipeline reports:
 
 Ten sample frames (320 x 240 time-of-flight captures of the team's test rig) are in [`data/sample/`](data/sample/), so the pipeline runs without external data.
 
-**Scope.** The 12 unit tests use synthetic point clouds. This package was put together after the course. It has never been checked against ground truth on real captures, and I claim no accuracy. In the course project the team also compared rotation rates with a motorized stand at known speeds. Those results are not in this repository.
+**Scope.** The 12 unit tests use synthetic point clouds. This package was put together after the course. It has never been checked against ground truth on real captures, and I claim no accuracy. In the course project the team also compared rotation rates with a motor turning at known speeds. Those results are not in this repository.
 
 ## Quick start
 
