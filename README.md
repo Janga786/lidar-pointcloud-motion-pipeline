@@ -103,16 +103,16 @@ printed.
 
 ### 5. `speed.py` — ICP-based rotation rate
 
-The headline algorithm.  Given two consecutive point clouds, point-to-
-point ICP recovers the SO(3) transform that aligns the second to the
+The headline algorithm.  Given two consecutive point clouds, 
+point-to-point ICP recovers the SO(3) transform that aligns the second to the
 first.  We decompose that transform into an axis/angle pair using
 
-$$
-\theta = \arccos\!\left(\frac{\operatorname{tr} R - 1}{2}\right),
+```math
+\theta = \arccos\!\left(\frac{\mathrm{tr}\,R - 1}{2}\right),
 \qquad
 \hat n = \frac{1}{2 \sin \theta}
 \bigl( R_{32} - R_{23},\; R_{13} - R_{31},\; R_{21} - R_{12} \bigr)
-$$
+```
 
 with safeguards at the degenerate angles (θ = 0 and θ = π).
 Summed over the whole sequence, this produces the average rotation
