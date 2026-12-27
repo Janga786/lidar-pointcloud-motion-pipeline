@@ -2,7 +2,7 @@
 
 A small Python package (Open3D + NumPy) with functions for the size, orientation, and rotation rate of an object in a sequence of time-of-flight point clouds.
 
-- **On synthetic point clouds the functions work.** The tests build a 2 x 1 x 0.5 m box and turn it: each side comes back within 0.05 m, and ICP finds a 5 degree turn within 1 degree.
+- **On synthetic point clouds the functions work.** The tests build a 2 x 1 x 0.5 m box. Lined up with the axes, each side comes back within 0.05 m; a turned box reads too large. ICP finds a 5 degree turn within 1 degree when both clouds hold the same points.
 - **On the ten real frames in this repository the results are wrong.** The code measures everything in view, not the object alone. The [next section](#what-is-wrong-on-the-sample-frames) says by how much.
 
 It grew out of my algorithm work on a team project in a computer engineering design course (CE 315, Fort Lewis College, Fall 2024): point-cloud dimension and rotation-axis estimation, RPM estimation, and conversion of the vendor `.xbin` format.
